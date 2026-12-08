@@ -1,7 +1,3 @@
-/* =========================================================
-   Ejercicio 4 · versión 1 — Fichas de animales con Flexbox
-   ========================================================= */
-
 /* ---------- Fuentes ---------- */
 @font-face {
     font-family: "Kulminoituva";
@@ -20,14 +16,10 @@
          url("../fonts/Note_this.ttf") format("truetype"),
          url("../fonts/Note_this.svg#Notethis") format("svg");
 }
-
-/* ---------- Página ---------- */
 body {
     margin: 0;
     background-color: #222;
 }
-
-/* ---------- Contenedor de las fichas ---------- */
 .fichas {
     display: flex;              /* las fichas se colocan en fila */
     justify-content: center;    /* centradas en horizontal */
@@ -38,7 +30,6 @@ body {
     list-style: none;
 }
 
-/* ---------- Ficha ---------- */
 .ficha {
     display: flex;              /* cada ficha también es flex */
     flex-direction: column;     /* título, imagen y texto en columna */
@@ -48,8 +39,6 @@ body {
     background: #fff url("../images/nota.jpg") repeat;
     border-radius: 8px;
 }
-
-/* ---------- Título ---------- */
 .ficha__titulo {
     margin: 28px 0 6px;
     font-family: "Kulminoituva", cursive;
@@ -58,20 +47,14 @@ body {
     text-transform: uppercase;
     letter-spacing: 1px;
 }
-
-/* ---------- Imagen ---------- */
 .ficha__imagen {
     background-color: #eee;
     border-radius: 4px;
     box-shadow: 0 0 4px rgba(0, 0, 0, 0.3);
 }
-
-/* ---------- Texto ---------- */
 .ficha__texto {
-    align-self: stretch;        /* el texto ocupa todo el ancho de la ficha */
     margin: 12px 0 0;
     padding: 0 8px;
     font-family: "Note this", cursive;
     font-size: 19px;
-    line-height: 28px;          /* coincide con las líneas de nota.jpg */
 }
