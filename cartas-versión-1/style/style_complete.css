@@ -1,0 +1,77 @@
+/* =========================================================
+   Ejercicio 4 · versión 1 — Fichas de animales con Flexbox
+   ========================================================= */
+
+/* ---------- Fuentes ---------- */
+@font-face {
+    font-family: "Kulminoituva";
+    src: url("../fonts/kulminoituva.eot");
+    src: url("../fonts/kulminoituva.eot?#iefix") format("embedded-opentype"),
+         url("../fonts/kulminoituva.woff") format("woff"),
+         url("../fonts/kulminoituva.ttf") format("truetype"),
+         url("../fonts/kulminoituva.svg#Kulminoituva") format("svg");
+}
+
+@font-face {
+    font-family: "Note this";
+    src: url("../fonts/Note_this.eot");
+    src: url("../fonts/Note_this.eot?#iefix") format("embedded-opentype"),
+         url("../fonts/Note_this.woff") format("woff"),
+         url("../fonts/Note_this.ttf") format("truetype"),
+         url("../fonts/Note_this.svg#Notethis") format("svg");
+}
+
+/* ---------- Página ---------- */
+body {
+    margin: 0;
+    background-color: #222;
+}
+
+/* ---------- Contenedor de las fichas ---------- */
+.fichas {
+    display: flex;              /* las fichas se colocan en fila */
+    justify-content: center;    /* centradas en horizontal */
+    align-items: stretch;       /* todas con la misma altura */
+    gap: 2px;                   /* separación mínima entre fichas */
+    margin: 80px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* ---------- Ficha ---------- */
+.ficha {
+    display: flex;              /* cada ficha también es flex */
+    flex-direction: column;     /* título, imagen y texto en columna */
+    align-items: center;        /* centrados en horizontal */
+    flex: 0 0 150px;            /* ancho fijo = ancho de la nota */
+    min-height: 500px;
+    background: #fff url("../images/nota.jpg") repeat;
+    border-radius: 8px;
+}
+
+/* ---------- Título ---------- */
+.ficha__titulo {
+    margin: 28px 0 6px;
+    font-family: "Kulminoituva", cursive;
+    font-size: 26px;
+    font-weight: normal;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ---------- Imagen ---------- */
+.ficha__imagen {
+    background-color: #eee;
+    border-radius: 4px;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.3);
+}
+
+/* ---------- Texto ---------- */
+.ficha__texto {
+    align-self: stretch;        /* el texto ocupa todo el ancho de la ficha */
+    margin: 12px 0 0;
+    padding: 0 8px;
+    font-family: "Note this", cursive;
+    font-size: 19px;
+    line-height: 28px;          /* coincide con las líneas de nota.jpg */
+}
