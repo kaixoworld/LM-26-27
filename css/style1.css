@@ -1,0 +1,50 @@
+/*importamos las tipografías*/
+@font-face {
+    font-family: 'kulminoituva';
+    src: url('../fonts/kulminoituva.eot') format('eot'),
+        url('../fonts/kulminoituva.ttf') format('ttf'),
+        url('../fonts/kulminoituva.woff') format('woff');
+}
+@font-face {
+    font-family: 'Note_this';
+    src: url('../fonts/Note_this.eot') format('eot'),
+        url('../fonts/Note_this.ttf') format('ttf'),
+        url('../fonts/Note_this.woff') format('woff');
+}
+*{ /*reiniciamos así las propiedades de los navegadores*/
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family: 'Note_this';
+    background-color: #202020;
+}
+h3{
+    font-family: 'kulminoituva';
+    font-size: 2em;
+    text-align: center;
+}
+.imagen{
+    text-align: center;
+}
+.card{
+    background: #fff url('../images/nota.jpg') repeat;
+    list-style-type: none;
+    width: 10%;
+    height: 50vh; /*5.% del Viewport Height*/
+    padding: 1.25%;
+    border-radius: 5%;
+    box-shadow: inset -10px 0px 19px 0px rgba(0, 0, 0, 0.3);
+}
+ul{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    gap: 0.25%; /*separo las card entre sí*/
+    min-height: 100vh;
+}
+p{
+    text-align: justify;
+}
